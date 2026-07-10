@@ -2,7 +2,7 @@
 
 A Power BI dashboard analyzing sales and transaction activity for NovaWallet, a mobile money platform, covering payment methods, revenue trends, customer segments, and transaction outcomes.
 
-![Dashboard](images/novawallet_dashboard.png)
+![Dashboard](Power%20BI%201.png)
 *NovaWallet Sales Dashboard*
 
 ## 📌 Overview
@@ -23,9 +23,9 @@ The dataset was provided as part of a Power BI training exercise, covering custo
 
 The model follows a star schema with three tables:
 
-* **Transactions_Fact** — the central fact table, holding transaction-level records (amount, payment method, service type, status, date)
-* **Customers_Dim** — customer details, including gender and customer segment
-* **Branches_Dim** — branch information linked to transactions
+* **Transactions_Fact**: the central fact table, holding transaction-level records (amount, payment method, service type, status, date)
+* **Customers_Dim**: customer details, including gender and customer segment
+* **Branches_Dim**: branch information linked to transactions
 
 Rather than building custom DAX measures, this report relies on Power BI's built-in aggregations (Sum, Average, Count) applied directly to fields, keeping the model lightweight while still supporting all the visuals and filtering.
 
@@ -47,7 +47,15 @@ The report page is built around a title banner, one multi-row card, four charts,
 
 ## 💡 Key Insight
 
-Transaction volume is overwhelmingly healthy: of roughly 6K transactions, 5.4K are completed, with only 0.3K pending and 0.3K failed. Revenue is fairly evenly spread across service types too, with Airtime (GHC 614.3K), Transfer (GHC 611.8K), Withdrawal (GHC 605.2K), Deposit (GHC 598.4K), and Bills Payment (GHC 580.4K) all landing within a tight range, suggesting no single service dominates usage. The customer base skews slightly male (3.31K vs. 2.69K female), and is fairly balanced across segments, with Adult (1,646) and Senior (1,511) customers ahead of Business (1,475) and Youth (1,368). Revenue over time is cyclical rather than steadily trending upward, swinging between roughly GHC 90K and GHC 120K per period with repeated peaks and dips, which points to seasonal or campaign-driven activity rather than organic growth. On the regional side, Upper East leads in payment method usage, with Cash as the dominant method across nearly every region.
+Transaction volume is overwhelmingly healthy: of roughly 6K transactions, 5.4K are completed, with only 0.3K pending and 0.3K failed. 
+
+Revenue is fairly evenly spread across service types too, with Airtime (GHC 614.3K), Transfer (GHC 611.8K), Withdrawal (GHC 605.2K), Deposit (GHC 598.4K), and Bills Payment (GHC 580.4K) all landing within a tight range, suggesting no single service dominates usage. 
+
+The customer base skews slightly male (3.31K vs. 2.69K female), and is fairly balanced across segments, with Adult (1,646) and Senior (1,511) customers ahead of Business (1,475) and Youth (1,368). 
+
+Revenue over time is cyclical rather than steadily trending upward, swinging between roughly GHC 90K and GHC 120K per period with repeated peaks and dips, which points to seasonal or campaign-driven activity rather than organic growth. 
+
+On the regional side, Upper East leads in payment method usage, with Cash as the dominant method across nearly every region.
 
 ## 🧰 Tools Used
 
